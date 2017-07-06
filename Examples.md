@@ -3,4 +3,4 @@
 # One category products list
 ![One category products list](https://zapodaj.net/images/12984110d0343.png)
 # Shopping list
-![https://zapodaj.net/images/43030c4f2b880.png](shopping list)
+![shopping list](https://zapodaj.net/images/43030c4f2b880.png)
